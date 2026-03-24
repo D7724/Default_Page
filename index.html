@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome | Interactive Landing Page</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-badge">✨ Welcome</div>
+            <h1 class="hero-title">
+                <span class="gradient-text">Interactive</span> Landing Page
+            </h1>
+            <p class="hero-subtitle">
+                A modern static website showcasing dynamic functionality powered by JavaScript
+            </p>
+        </section>
+
+        <!-- Interactive Cards Grid -->
+        <section class="cards-grid">
+            <!-- Clock Card -->
+            <div class="card clock-card">
+                <div class="card-icon">🕐</div>
+                <h2 class="card-title">Live Clock</h2>
+                <div class="clock-display">
+                    <div class="time" id="clock-time">00:00:00</div>
+                    <div class="date" id="clock-date">Loading...</div>
+                </div>
+                <div class="clock-controls">
+                    <button class="btn btn-small" id="toggle-12h">12h Format</button>
+                    <button class="btn btn-small" id="toggle-seconds">Hide Seconds</button>
+                </div>
+            </div>
+
+            <!-- Counter Card -->
+            <div class="card counter-card">
+                <div class="card-icon">🔢</div>
+                <h2 class="card-title">Interactive Counter</h2>
+                <div class="counter-display">
+                    <button class="counter-btn" id="decrement">−</button>
+                    <span class="counter-value" id="counter-value">0</span>
+                    <button class="counter-btn" id="increment">+</button>
+                </div>
+                <div class="counter-controls">
+                    <button class="btn btn-small" id="reset-counter">Reset</button>
+                    <button class="btn btn-small btn-accent" id="random-add">Random +</button>
+                </div>
+            </div>
+
+            <!-- Todo Card -->
+            <div class="card todo-card">
+                <div class="card-icon">📝</div>
+                <h2 class="card-title">Quick Notes</h2>
+                <div class="todo-input-group">
+                    <input type="text" id="todo-input" class="todo-input" placeholder="Add a note...">
+                    <button class="btn btn-accent" id="add-todo">Add</button>
+                </div>
+                <ul class="todo-list" id="todo-list">
+                    <li class="todo-item">
+                        <span>Welcome to your notes!</span>
+                        <button class="delete-btn" data-delete>×</button>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Theme Toggle Card -->
+            <div class="card theme-card">
+                <div class="card-icon">🎨</div>
+                <h2 class="card-title">Theme Mode</h2>
+                <div class="theme-buttons">
+                    <button class="theme-btn" data-theme="light" id="theme-light">
+                        ☀️ Light
+                    </button>
+                    <button class="theme-btn" data-theme="dark" id="theme-dark">
+                        🌙 Dark
+                    </button>
+                    <button class="theme-btn" data-theme="auto" id="theme-auto">
+                        🔄 Auto
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Button Section -->
+        <section class="buttons-section">
+            <h2 class="section-title">Fun Interactions</h2>
+            <div class="buttons-row">
+                <button class="btn btn-large" id="surprise-btn">
+                    🎁 Surprise Me!
+                </button>
+                <button class="btn btn-large btn-outline" id="countdown-btn">
+                    ⏰ Countdown Timer
+                </button>
+            </div>
+            <div class="message-box" id="message-box">
+                <p class="message-text" id="message-text">Click a button above!</p>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Built with pure HTML, CSS & JavaScript 🚀</p>
+            <p class="status-text">
+                <span class="status-dot"></span>
+                JavaScript is running perfectly
+            </p>
+        </footer>
+    </main>
+
+    <!-- Countdown Modal -->
+    <div class="modal" id="countdown-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close">×</button>
+            <h2 class="modal-title">⏰ Countdown Timer</h2>
+            <div class="countdown-display">
+                <div class="countdown-inputs">
+                    <input type="number" id="countdown-minutes" min="0" max="99" value="5" placeholder="Min">
+                    <span>:</span>
+                    <input type="number" id="countdown-seconds" min="0" max="59" value="0" placeholder="Sec">
+                </div>
+            </div>
+            <div class="countdown-controls">
+                <button class="btn btn-accent" id="start-countdown">Start</button>
+                <button class="btn" id="pause-countdown">Pause</button>
+                <button class="btn" id="reset-countdown">Reset</button>
+            </div>
+            <div class="countdown-progress">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
